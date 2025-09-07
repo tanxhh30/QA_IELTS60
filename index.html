@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>English Q&A Practice</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+    }
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 15px;
+    }
+    #qaAssistant {
+      margin: 20px auto;
+      max-width: 500px;
+      padding: 10px;
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    #qaChatBox {
+      height: 250px;
+      overflow-y: auto;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 10px;
+      text-align: left;
+      background: #fafafa;
+      margin-bottom: 10px;
+    }
+    .message {
+      margin: 6px 0;
+      padding: 6px 10px;
+      border-radius: 6px;
+    }
+    .machine {
+      background: #e1f5fe;
+    }
+    .user {
+      background: #fff3e0;
+      text-align: right;
+    }
+    button {
+      margin: 5px;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #qaAskBtn { background: #2196F3; color: white; }
+    #qaMicBtn { background: #FF5722; color: white; }
+    #qaScoreBoard {
+      margin-top: 10px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <!-- Tiêu đề -->
+  <header>
+    <h1>🦻🏻 English Q&A Practice IELTS 6.0 🧑🏻‍🎤 </h1>
+    <h2>Hometown - Study - Food - Work - Technology - Travel</h2>
+    <p>Bấm <strong>"Máy hỏi câu mới"</strong> để bắt đầu luyện tập.</p>
+  </header>
+
+  <!-- Khung Hỏi-Đáp -->
+  <main>
+    <div id="qaAssistant">
+      <div id="qaChatBox"></div>
+      <button id="qaAskBtn">📘 Máy hỏi câu mới</button>
+      <button id="qaMicBtn">🎤 Trả lời</button>
+      <div id="qaScoreBoard">Điểm của bạn: <span id="qaScore">0</span></div>
+    </div>
+  </main>
+
+  <footer style="margin-top:20px; font-size:14px; color:#666;">
+    <p>Thiết kế cho Mobile • Hỗ trợ Chrome / Edge NTT LONG XUYÊN</p>
+  </footer>
+
+  <script>
+    const qaChatBox = document.getElementById("qaChatBox");
+    const qaAskBtn = document.getElementById("qaAskBtn");
+    const qaMicBtn = document.getElementById("qaMicBtn");
+    const qaScoreSpan = document.getElementById("qaScore");
+
+    let currentQuestion = "";
+    let qaData = [];
+    let qaScore = 0;
+
+    // Load dữ liệu từ file questions.json
+    async function loadQuestions() {
+      try {
+        const res = await fetch("questions.json");
+        qaData = await res.json();
+        console.log("✅ Loaded questions:", qaData);
+      } catch (err) {
+        console.error("❌ Lỗi khi load questions.json:", err);
+        alert("Không tải được file questions.json");
+      }
+    }
+    loadQuestions();
+
+    // Thêm tin nhắn dạng bubble
+    function addQAmessage(sender, text) {
+      const div = document.createElement("div");
+      if (sender === "Máy") {
+        div.className = "message machine";
+        div.innerHTML = `<strong>🤖 ${sender}:</strong> ${text}`;
+      } else {
+        div.className = "message user";
+        div.innerHTML = `<strong>🙋 ${sender}:</strong> ${text}`;
+      }
+      qaChatBox.appendChild(div);
+      qaChatBox.scrollTop = qaChatBox.scrollHeight;
+    }
+
+    // Máy hỏi câu mới
+    function askNewQuestion() {
+      if (qaData.length === 0) {
+        alert("⚠️ Chưa có dữ liệu câu hỏi.");
+        return;
+      }
+      const item = qaData[Math.floor(Math.random() * qaData.length)];
+      currentQuestion = item.q;
+      addQAmessage("Máy", currentQuestion);
+      qaSpeakText(currentQuestion);
+    }
+
+    // Nút "Máy hỏi câu mới"
+    qaAskBtn.addEventListener("click", () => {
+      askNewQuestion();
+    });
+
+    // === Nhận diện giọng nói ===
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRecognition) {
+      alert("⚠️ Trình duyệt không hỗ trợ nhận diện giọng nói. Hãy dùng Chrome hoặc Edge mới nhất.");
+    }
+
+    let qaRecognition;
+    if (SpeechRecognition) {
+      qaRecognition = new SpeechRecognition();
+      qaRecognition.lang = "en-US";
+      qaRecognition.interimResults = false;
+
+      qaMicBtn.addEventListener("click", () => {
+        if (!currentQuestion) {
+          alert("👉 Hãy để máy hỏi trước rồi bạn mới trả lời nhé!");
+          return;
+        }
+        qaRecognition.start();
+      });
+
+      qaRecognition.onresult = (event) => {
+        const transcript = event.results[0][0].transcript;
+        addQAmessage("Bạn", transcript);
+
+        // Tìm câu hỏi hiện tại trong data
+        const item = qaData.find(q => q.q === currentQuestion);
+
+        if (item) {
+          let resultObj = checkSimilarity(transcript, item.answers);
+          addQAmessage("Máy", resultObj.message);
+          qaSpeakText(resultObj.message);
+
+          // ✅ Cộng điểm
+          qaScore += resultObj.score;
+          qaScoreSpan.textContent = qaScore;
+        } else {
+          addQAmessage("Máy", "❌ Không tìm thấy câu hỏi để đối chiếu.");
+          qaSpeakText("I cannot find the question to check.");
+        }
+
+        // Hỏi câu mới sau 3 giây
+        setTimeout(() => {
+          askNewQuestion();
+        }, 3000);
+      };
+
+      qaRecognition.onerror = (event) => {
+        console.error("Lỗi mic:", event.error);
+        alert("⚠️ Không nhận được tín hiệu từ micro. Vui lòng kiểm tra lại quyền micro.");
+      };
+    }
+
+    // === Hàm đánh giá độ chính xác + trả điểm ===
+    function checkSimilarity(userText, sampleAnswers) {
+      let cleanUser = userText.toLowerCase().replace(/[.,!?]/g, "");
+      let bestScore = 0;
+      let bestAnswer = "";
+
+      sampleAnswers.forEach(answer => {
+        let cleanSample = answer.toLowerCase().replace(/[.,!?]/g, "");
+        let wordsSample = cleanSample.split(" ");
+        let wordsUser = cleanUser.split(" ");
+
+        let match = wordsUser.filter(word => wordsSample.includes(word)).length;
+        let similarity = (match / wordsSample.length) * 100;
+
+        if (similarity > bestScore) {
+          bestScore = similarity;
+          bestAnswer = answer;
+        }
+      });
+
+      if (bestScore > 80) {
+        return { message: "✅ Good! Your answer is very close.", score: 2 };
+      } else if (bestScore > 50) {
+        return { message: "⚠️ Almost correct. Example: " + bestAnswer, score: 1 };
+      } else {
+        return { message: "❌ Not correct. Example: " + bestAnswer, score: 0 };
+      }
+    }
+
+    // Đọc văn bản (máy nói)
+    function qaSpeakText(text) {
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = "en-US"; 
+      speechSynthesis.speak(utterance);
+    }
+  </script>
+</body>
+</html>

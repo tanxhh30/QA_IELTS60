@@ -1,0 +1,2301 @@
+[
+  {
+    "q": "Where is your hometown?",
+    "answers": [
+      "My hometown is in An Giang province, in the south of Vietnam.",
+      "I come from Long Xuyen city, which is not very big but quite lively.",
+      "It’s in the Mekong Delta, surrounded by rivers and rice fields."
+    ]
+  },
+  {
+    "q": "Is your hometown a big city or a small place?",
+    "answers": [
+      "It’s a small city, not too crowded but still modern enough.",
+      "It’s more like a town, so life is quite simple and relaxed.",
+      "It’s not very big, but it has almost everything people need."
+    ]
+  },
+  {
+    "q": "What do you like most about your hometown?",
+    "answers": [
+      "I like the friendly people the most.",
+      "The food in my hometown is what I love most.",
+      "I enjoy the peaceful and natural environment there."
+    ]
+  },
+  {
+    "q": "What do you dislike about your hometown?",
+    "answers": [
+      "Sometimes it feels too quiet, and there are not many activities.",
+      "The weather can be very hot, which I don’t enjoy.",
+      "Job opportunities are limited compared to bigger cities."
+    ]
+  },
+  {
+    "q": "Is your hometown a good place for young people?",
+    "answers": [
+      "Yes, it’s good for a peaceful life but maybe not very exciting.",
+      "For young people, it’s safe and friendly, but jobs are limited.",
+      "It’s a nice place to grow up, but many young people move away."
+    ]
+  },
+  {
+    "q": "How has your hometown changed over the years?",
+    "answers": [
+      "It has become more modern with new buildings and shops.",
+      "There are more cars and motorbikes now compared to before.",
+      "The population has grown, and it feels busier than in the past."
+    ]
+  },
+  {
+    "q": "Do you think your hometown will change in the future?",
+    "answers": [
+      "Yes, it will become more developed and modern.",
+      "I think more people will move there because of better infrastructure.",
+      "It might lose some of its natural beauty if too many buildings appear."
+    ]
+  },
+  {
+    "q": "What is the most famous thing about your hometown?",
+    "answers": [
+      "My hometown is famous for its traditional food.",
+      "It’s known for beautiful rice fields and rivers.",
+      "Tourists usually come for the local festivals."
+    ]
+  },
+  {
+    "q": "Do you prefer living in your hometown or in another city?",
+    "answers": [
+      "I prefer living in a bigger city for more opportunities.",
+      "I like my hometown because it’s peaceful and familiar.",
+      "It depends, I enjoy both depending on my life stage."
+    ]
+  },
+  {
+    "q": "Is your hometown a popular place for tourists?",
+    "answers": [
+      "Yes, tourists like to visit for the culture and food.",
+      "Not really, but some travelers come to see the countryside.",
+      "It’s not very famous, but it’s charming in its own way."
+    ]
+  },
+  {
+    "q": "What do you usually do when you go back to your hometown?",
+    "answers": [
+      "I usually spend time with my family.",
+      "I meet my old friends and catch up with them.",
+      "I enjoy eating local dishes that I can’t find elsewhere."
+    ]
+  },
+  {
+    "q": "What is the weather like in your hometown?",
+    "answers": [
+      "It’s mostly hot and humid since it’s in the south of Vietnam.",
+      "There are two main seasons: the rainy season and the dry season.",
+      "It’s usually warm, but sometimes it rains heavily."
+    ]
+  },
+  {
+    "q": "Do you think your hometown is a good place for children?",
+    "answers": [
+      "Yes, it’s safe and children can play outside freely.",
+      "The community is close-knit, so people take care of each other.",
+      "Children can enjoy nature and grow up in a peaceful environment."
+    ]
+  },
+  {
+    "q": "Are there many shops in your hometown?",
+    "answers": [
+      "Yes, there are more and more shops now.",
+      "There are enough local shops for daily needs.",
+      "We don’t have very big shopping malls, but markets are everywhere."
+    ]
+  },
+  {
+    "q": "Is it easy to travel around your hometown?",
+    "answers": [
+      "Yes, most people use motorbikes to get around.",
+      "It’s easy because the town is not very big.",
+      "Public transport is limited, but people can travel by bus or boat."
+    ]
+  },
+  {
+    "q": "Do you think your hometown is suitable for elderly people?",
+    "answers": [
+      "Yes, it’s quiet and not stressful.",
+      "The living cost is low, so it’s easier for retired people.",
+      "It’s a safe place for elderly people to live peacefully."
+    ]
+  },
+  {
+    "q": "Is there anything special about the culture in your hometown?",
+    "answers": [
+      "Yes, people often celebrate traditional festivals together.",
+      "Food culture is very special and unique in my hometown.",
+      "People still keep many traditional customs and values."
+    ]
+  },
+  {
+    "q": "Are there good schools in your hometown?",
+    "answers": [
+      "Yes, there are some good schools, but not as many as in big cities.",
+      "Education is improving, but the facilities are still basic.",
+      "Most children study in local schools, and some move to cities later."
+    ]
+  },
+  {
+    "q": "What do most people in your hometown do for a living?",
+    "answers": [
+      "Many people are farmers, especially in the countryside.",
+      "Some people work in small businesses or shops.",
+      "In the city area, people often work in offices or services."
+    ]
+  },
+  {
+    "q": "Do you feel proud of your hometown?",
+    "answers": [
+      "Yes, because it’s where I was born and raised.",
+      "I’m proud of the culture and traditions we have.",
+      "I’m proud of the friendly people and the peaceful life there."
+    ]
+  },
+  {
+    "q": "Would you like to live in your hometown in the future?",
+    "answers": [
+      "Maybe, if I want a quieter life when I get older.",
+      "Yes, because it’s always home for me.",
+      "Not really, because I prefer a more dynamic city."
+    ]
+  },
+  {
+    "q": "Do you think young people like your hometown?",
+    "answers": [
+      "Some like it because it’s peaceful and safe.",
+      "Many young people feel it’s too quiet and want to move away.",
+      "They usually stay for family but leave for better jobs."
+    ]
+  },
+  {
+    "q": "What kind of transport do people use in your hometown?",
+    "answers": [
+      "Most people use motorbikes every day.",
+      "Some people travel by bicycles or buses.",
+      "Boats are also used in the countryside near rivers."
+    ]
+  },
+  {
+    "q": "Is it expensive to live in your hometown?",
+    "answers": [
+      "No, the cost of living is quite low compared to big cities.",
+      "Food and housing are affordable for most people.",
+      "It’s cheaper than Hanoi or Ho Chi Minh City."
+    ]
+  },
+  {
+    "q": "Are there many job opportunities in your hometown?",
+    "answers": [
+      "Not really, most jobs are in farming or small businesses.",
+      "There are some opportunities, but not as many as in big cities.",
+      "Many people have to move to larger cities to find better jobs."
+    ]
+  },
+  {
+    "q": "Do people in your hometown prefer traditional or modern lifestyles?",
+    "answers": [
+      "Most people still prefer a traditional lifestyle.",
+      "The younger generation likes a more modern way of living.",
+      "It’s a mix of both, depending on the age group."
+    ]
+  },
+  {
+    "q": "Are there any famous landmarks in your hometown?",
+    "answers": [
+      "Yes, there is a well-known pagoda that attracts many visitors.",
+      "There are some old temples and historical sites.",
+      "The rivers and rice fields are also special landmarks."
+    ]
+  },
+  {
+    "q": "What kinds of entertainment are there in your hometown?",
+    "answers": [
+      "People usually go to the cinema or cafes.",
+      "There are karaoke bars where friends gather.",
+      "Traditional festivals are also a form of entertainment."
+    ]
+  },
+  {
+    "q": "Do people in your hometown like sports?",
+    "answers": [
+      "Yes, football is the most popular sport.",
+      "Many young people enjoy playing badminton or volleyball.",
+      "Some people go jogging or cycling in the mornings."
+    ]
+  },
+  {
+    "q": "Is your hometown safe?",
+    "answers": [
+      "Yes, it’s very safe compared to big cities.",
+      "Crime is rare, and people know each other well.",
+      "It feels secure to walk outside, even at night."
+    ]
+  },
+  {
+    "q": "Are there many tourists in your hometown?",
+    "answers": [
+      "A few tourists visit, especially during festivals.",
+      "It’s not very famous, so not many come.",
+      "Tourism is growing, but still quite small."
+    ]
+  },
+  {
+    "q": "What do people usually eat in your hometown?",
+    "answers": [
+      "People eat a lot of rice and fish.",
+      "Street food is very common and cheap.",
+      "Traditional dishes like fish noodle soup are popular."
+    ]
+  },
+  {
+    "q": "Do you think your hometown is a good place to work?",
+    "answers": [
+      "It’s okay if you work in farming or small business.",
+      "Not really, because job choices are limited.",
+      "It’s good for simple work but not for high careers."
+    ]
+  },
+  {
+    "q": "Do many young people move away from your hometown?",
+    "answers": [
+      "Yes, many go to bigger cities for jobs and study.",
+      "It’s common for young people to leave for more opportunities.",
+      "Most return only during holidays to visit family."
+    ]
+  },
+  {
+    "q": "What do you miss most when you are away from your hometown?",
+    "answers": [
+      "I miss my family the most.",
+      "The food from my hometown is what I miss most.",
+      "I miss the peaceful life and fresh air."
+    ]
+  },
+  {
+    "q": "Is there pollution in your hometown?",
+    "answers": [
+      "Not much, but traffic is causing more pollution now.",
+      "The air is still fresh compared to big cities.",
+      "Sometimes the rivers are polluted by waste."
+    ]
+  },
+  {
+    "q": "Do you think your hometown is modern or traditional?",
+    "answers": [
+      "It’s a mix of both, with modern shops and traditional houses.",
+      "Mostly traditional, but it’s changing slowly.",
+      "It’s becoming more modern every year."
+    ]
+  },
+  {
+    "q": "What is the best time to visit your hometown?",
+    "answers": [
+      "The best time is during the festival season.",
+      "It’s nicest in the dry season when the weather is clear.",
+      "I think anytime is fine because it’s always warm."
+    ]
+  },
+  {
+    "q": "What festivals are celebrated in your hometown?",
+    "answers": [
+      "The Lunar New Year is the biggest festival.",
+      "We also have local religious festivals.",
+      "Mid-Autumn Festival is very popular with children."
+    ]
+  },
+  {
+    "q": "Do people in your hometown prefer to eat at home or outside?",
+    "answers": [
+      "Most people prefer to eat at home with family.",
+      "Young people like to eat outside in cafes or restaurants.",
+      "It depends, but traditional families usually eat at home."
+    ]
+  },
+  {
+    "q": "Are there parks in your hometown?",
+    "answers": [
+      "Yes, there are some small parks where people exercise.",
+      "Children often play in the local parks.",
+      "The parks are not very big, but they are relaxing."
+    ]
+  },
+  {
+    "q": "Do you think your hometown is friendly?",
+    "answers": [
+      "Yes, people are very kind and helpful.",
+      "Neighbors often know and support each other.",
+      "It’s easy to make friends in my hometown."
+    ]
+  },
+  {
+    "q": "What do you usually do in your free time in your hometown?",
+    "answers": [
+      "I often go out for coffee with friends.",
+      "I sometimes join family gatherings at home.",
+      "I like walking around the market or along the river."
+    ]
+  },
+  {
+    "q": "Are there hospitals in your hometown?",
+    "answers": [
+      "Yes, there are some hospitals but not very big.",
+      "For serious treatment, people go to bigger cities.",
+      "Basic healthcare is available for most residents."
+    ]
+  },
+  {
+    "q": "Do you think your hometown is a good place to study?",
+    "answers": [
+      "It’s good for basic education, but higher education is limited.",
+      "There are some good schools, but not many universities.",
+      "Most students move away for better study opportunities."
+    ]
+  },
+  {
+    "q": "If a tourist visits your hometown, what should they see?",
+    "answers": [
+      "They should see the local markets and taste the food.",
+      "The rivers and rice fields are very beautiful to visit.",
+      "They should visit the old temples and pagodas."
+    ]
+  },
+  {
+    "q": "Would you recommend your hometown to foreigners?",
+    "answers": [
+      "Yes, because it’s peaceful and has great food.",
+      "Of course, they can experience Vietnamese culture there.",
+      "Yes, it’s not famous but it’s very authentic."
+    ]
+  },
+  {
+    "q": "Do you think you will always feel connected to your hometown?",
+    "answers": [
+      "Yes, because it’s where I grew up.",
+      "Even if I live far away, I still feel close to it.",
+      "Definitely, my family and memories are there."
+    ]
+  },
+  {
+    "q": "What is the biggest problem in your hometown?",
+    "answers": [
+      "The lack of good jobs is the biggest problem.",
+      "Sometimes flooding is a big issue in the rainy season.",
+      "Pollution is slowly becoming a problem too."
+    ]
+  },
+
+
+  {
+    "q": "What subject are you studying now?",
+    "answers": [
+      "I’m studying English because it’s very important for my future.",
+      "At the moment, I’m focusing on computer science at my university.",
+      "Right now, I’m studying business management."
+    ]
+  },
+  {
+    "q": "Why did you choose to study this subject?",
+    "answers": [
+      "I chose it because I have always been interested in languages.",
+      "It’s useful for finding a good job in the future.",
+      "My parents encouraged me, and I also enjoy this field."
+    ]
+  },
+  {
+    "q": "Do you enjoy studying your subject?",
+    "answers": [
+      "Yes, I really enjoy it, especially the practical parts.",
+      "Most of the time, I enjoy it, though some topics are challenging.",
+      "Yes, because it allows me to learn new things every day."
+    ]
+  },
+  {
+    "q": "What is the most interesting part of your subject?",
+    "answers": [
+      "For me, the most interesting part is practicing speaking English.",
+      "I find the projects and teamwork very interesting.",
+      "I enjoy the research part because I can discover new ideas."
+    ]
+  },
+  {
+    "q": "What is the most difficult part of your subject?",
+    "answers": [
+      "Writing essays in English is quite difficult for me.",
+      "I find understanding technical terms quite challenging.",
+      "The exams are the most difficult because they require deep knowledge."
+    ]
+  },
+  {
+    "q": "Do you prefer studying alone or with friends?",
+    "answers": [
+      "I prefer studying alone because I can concentrate better.",
+      "Studying with friends is great for discussing ideas.",
+      "I like both, depending on the subject and situation."
+    ]
+  },
+  {
+    "q": "How many hours a day do you usually study?",
+    "answers": [
+      "On average, I study around three hours a day.",
+      "I usually spend two hours on weekdays and more at weekends.",
+      "It depends, but I try to study at least one or two hours daily."
+    ]
+  },
+  {
+    "q": "Do you think you are a good student?",
+    "answers": [
+      "I try to be responsible and hardworking.",
+      "I’m not the best, but I always put in effort.",
+      "Yes, I think I’m disciplined and eager to learn."
+    ]
+  },
+  {
+    "q": "What kind of school did you go to?",
+    "answers": [
+      "I went to a public high school in my hometown.",
+      "I studied at a normal school, not a special one.",
+      "My school was small but had very dedicated teachers."
+    ]
+  },
+  {
+    "q": "What is your favorite subject at school?",
+    "answers": [
+      "My favorite subject is English because it’s useful.",
+      "I like math the most since it’s logical and clear.",
+      "History is my favorite because I enjoy learning about the past."
+    ]
+  },
+  {
+    "q": "Is there a subject you dislike?",
+    "answers": [
+      "Yes, I don’t really like chemistry because it’s complicated.",
+      "I find physics difficult, so I don’t enjoy it much.",
+      "I don’t like literature because I struggle with analyzing poems."
+    ]
+  },
+  {
+    "q": "Do you prefer reading books or using the internet to study?",
+    "answers": [
+      "I prefer the internet because it’s faster and more convenient.",
+      "Books are more reliable, but the internet is easier to use.",
+      "I like both, depending on what I’m studying."
+    ]
+  },
+  {
+    "q": "What do you usually do in a typical school day?",
+    "answers": [
+      "I usually attend classes, take notes, and review lessons.",
+      "I spend most of the day listening to lectures and group discussions.",
+      "I study, do homework, and sometimes join extracurricular activities."
+    ]
+  },
+  {
+    "q": "Do you enjoy homework?",
+    "answers": [
+      "Not really, but I know it helps me practice.",
+      "I don’t enjoy it, but it’s necessary for learning.",
+      "Sometimes, especially when the homework is creative."
+    ]
+  },
+  {
+    "q": "Do you think studying is important?",
+    "answers": [
+      "Yes, studying is important for building knowledge and skills.",
+      "Of course, it helps us prepare for the future.",
+      "Studying is necessary if we want to achieve our goals."
+    ]
+  },
+  {
+    "q": "Do you use technology to study?",
+    "answers": [
+      "Yes, I often use my laptop and phone to study online.",
+      "I use apps and websites to practice languages.",
+      "Technology makes studying much easier and faster for me."
+    ]
+  },
+  {
+    "q": "What do you usually bring to school?",
+    "answers": [
+      "I usually bring my books, notebooks, and pens.",
+      "I always carry my laptop for studying.",
+      "I bring my phone and earphones to listen to recordings."
+    ]
+  },
+  {
+    "q": "Do you prefer morning classes or afternoon classes?",
+    "answers": [
+      "I prefer morning classes because I feel more active.",
+      "Afternoon classes are better because I’m not sleepy.",
+      "I like morning classes since I can finish early."
+    ]
+  },
+  {
+    "q": "Do you enjoy group projects?",
+    "answers": [
+      "Yes, because I can learn from other people’s ideas.",
+      "Sometimes, but it depends on the team members.",
+      "Not always, because some people don’t work hard."
+    ]
+  },
+  {
+    "q": "What is your goal in studying?",
+    "answers": [
+      "My goal is to pass the IELTS exam with a good score.",
+      "I want to get a good degree and find a good job.",
+      "My aim is to improve my knowledge and skills for the future."
+    ]
+  },
+  {
+    "q": "Do you think teachers play an important role in studying?",
+    "answers": [
+      "Yes, teachers guide and inspire students to learn.",
+      "Of course, they make difficult subjects easier to understand.",
+      "Teachers are important because they motivate us."
+    ]
+  },
+  {
+    "q": "Do you like studying in silence?",
+    "answers": [
+      "Yes, silence helps me focus better.",
+      "Most of the time, I need a quiet place to study.",
+      "Sometimes I listen to music, but usually I prefer silence."
+    ]
+  },
+  {
+    "q": "Do you prefer exams or presentations?",
+    "answers": [
+      "I prefer presentations because they are less stressful.",
+      "Exams are better since they are straightforward.",
+      "I like presentations because I can express my ideas."
+    ]
+  },
+  {
+    "q": "Do you like learning foreign languages?",
+    "answers": [
+      "Yes, I like learning languages to connect with people.",
+      "Of course, it helps me travel and study abroad.",
+      "I enjoy it because it opens many opportunities."
+    ]
+  },
+  {
+    "q": "Do you like studying science subjects?",
+    "answers": [
+      "Not much, I find them difficult to understand.",
+      "I like some science subjects like biology.",
+      "Science is interesting, but sometimes it’s too technical."
+    ]
+  },
+  {
+    "q": "Do you prefer practical lessons or theory lessons?",
+    "answers": [
+      "I prefer practical lessons because they are more useful.",
+      "Theory is important, but practice helps me remember better.",
+      "Practical lessons are more exciting and easy to apply."
+    ]
+  },
+  {
+    "q": "Do you usually review your lessons?",
+    "answers": [
+      "Yes, I usually review before exams.",
+      "I try to review every weekend to remember things.",
+      "Sometimes I don’t review until the test is near."
+    ]
+  },
+  {
+    "q": "Do you study better in the morning or at night?",
+    "answers": [
+      "I study better in the morning when I’m fresh.",
+      "At night, it’s quieter, so I can focus more.",
+      "Both are fine, but I prefer mornings."
+    ]
+  },
+  {
+    "q": "Do you think students should wear uniforms?",
+    "answers": [
+      "Yes, uniforms make everyone equal.",
+      "I think uniforms are good because they create discipline.",
+      "Not always, because students should express themselves."
+    ]
+  },
+  {
+    "q": "Do you like studying at home?",
+    "answers": [
+      "Yes, because it’s comfortable and quiet.",
+      "Sometimes, but I get distracted easily at home.",
+      "I prefer studying at the library rather than at home."
+    ]
+  },
+  {
+    "q": "Do you think studying abroad is a good idea?",
+    "answers": [
+      "Yes, because it gives more opportunities and experiences.",
+      "Of course, studying abroad helps students learn new cultures.",
+      "It’s a great chance to improve knowledge and language."
+    ]
+  },
+  {
+    "q": "Do you like reading books for study?",
+    "answers": [
+      "Yes, books are reliable sources of information.",
+      "I prefer books for deep understanding.",
+      "Sometimes I read books, but I also use the internet."
+    ]
+  },
+  {
+    "q": "Do you think grades are important?",
+    "answers": [
+      "Yes, grades show how much we have learned.",
+      "They are important, but not everything in life.",
+      "I think learning is more important than just grades."
+    ]
+  },
+  {
+    "q": "Do you think your major will help you in the future?",
+    "answers": [
+      "Yes, my major is directly connected to my future career.",
+      "Of course, it will give me the skills I need.",
+      "It will be useful for both work and personal growth."
+    ]
+  },
+  {
+    "q": "Do you enjoy attending lectures?",
+    "answers": [
+      "Yes, lectures help me understand topics better.",
+      "Sometimes they are boring, but still important.",
+      "I prefer interactive lessons more than just lectures."
+    ]
+  },
+  {
+    "q": "Do you prefer online classes or face-to-face classes?",
+    "answers": [
+      "I prefer face-to-face classes for better communication.",
+      "Online classes are convenient, but not very interactive.",
+      "Both are useful, depending on the situation."
+    ]
+  },
+  {
+    "q": "Do you enjoy studying history?",
+    "answers": [
+      "Yes, because I like learning about past events.",
+      "History helps me understand different cultures.",
+      "It’s interesting, but sometimes too many dates to remember."
+    ]
+  },
+  {
+    "q": "Do you like studying art subjects?",
+    "answers": [
+      "Yes, art is creative and fun.",
+      "I like drawing and designing in art classes.",
+      "Art helps me express myself better."
+    ]
+  },
+  {
+    "q": "Do you think boys and girls study differently?",
+    "answers": [
+      "Not really, it depends on the individual.",
+      "Some people think girls are more careful, but I’m not sure.",
+      "Both boys and girls can study equally well."
+    ]
+  },
+  {
+    "q": "Do you like studying in the library?",
+    "answers": [
+      "Yes, because the library is very quiet.",
+      "I like it because there are many books around me.",
+      "It helps me concentrate better than studying at home."
+    ]
+  },
+  {
+    "q": "Do you usually study on weekends?",
+    "answers": [
+      "Yes, I usually spend some time studying on weekends.",
+      "I try to balance study and relaxation on weekends.",
+      "Sometimes I study, but I also hang out with friends."
+    ]
+  },
+  {
+    "q": "Do you enjoy studying with technology?",
+    "answers": [
+      "Yes, apps and online courses are very helpful.",
+      "Technology makes studying more fun and interactive.",
+      "I enjoy it because it saves time and effort."
+    ]
+  },
+  {
+    "q": "Do you think students should learn more practical skills?",
+    "answers": [
+      "Yes, practical skills are important for real life.",
+      "Of course, not everything should be theory.",
+      "Practical lessons make study more useful."
+    ]
+  },
+  {
+    "q": "Do you think your country’s education system is good?",
+    "answers": [
+      "It’s good but still needs improvement.",
+      "Some parts are strong, but others are outdated.",
+      "Education is improving, but there is still a long way to go."
+    ]
+  },
+  {
+    "q": "Do you enjoy studying English?",
+    "answers": [
+      "Yes, English is interesting and very useful.",
+      "I enjoy it because I can talk with foreigners.",
+      "English helps me in both study and work."
+    ]
+  },
+  {
+    "q": "Do you think studying is stressful?",
+    "answers": [
+      "Sometimes it’s stressful, especially before exams.",
+      "Yes, because there is too much homework.",
+      "It can be stressful, but I try to manage it."
+    ]
+  },
+  {
+    "q": "Do you like studying math?",
+    "answers": [
+      "Yes, because it’s logical and clear.",
+      "I find it interesting, but sometimes difficult.",
+      "Math is useful for solving real-life problems."
+    ]
+  },
+  {
+    "q": "What do you plan to study in the future?",
+    "answers": [
+      "I plan to study more English to reach a higher level.",
+      "I want to study computer science for my career.",
+      "In the future, I’d like to study business and management."
+    ]
+  },
+
+
+  {
+    "q": "What is your favorite food?",
+    "answers": [
+      "My favorite food is noodles because they are quick and tasty.",
+      "I like pizza the most since it’s both delicious and convenient.",
+      "I enjoy Vietnamese pho because it has a unique flavor."
+    ]
+  },
+  {
+    "q": "Do you like trying new foods?",
+    "answers": [
+      "Yes, I like to try new dishes whenever I travel.",
+      "Of course, tasting new food is a way to explore culture.",
+      "I enjoy trying new food because it makes life more exciting."
+    ]
+  },
+  {
+    "q": "How often do you eat out?",
+    "answers": [
+      "I usually eat out once or twice a week.",
+      "Mostly on weekends, I go out with friends or family.",
+      "Not often, because I prefer home-cooked meals."
+    ]
+  },
+  {
+    "q": "Do you prefer eating at home or in restaurants?",
+    "answers": [
+      "I prefer eating at home because it’s healthier.",
+      "Restaurants are nice for special occasions.",
+      "I like both, depending on the situation."
+    ]
+  },
+  {
+    "q": "What is a traditional dish in your country?",
+    "answers": [
+      "Pho is a traditional dish in Vietnam that everyone loves.",
+      "Banh mi is famous for its unique taste and variety.",
+      "Spring rolls are also a very popular traditional food here."
+    ]
+  },
+  {
+    "q": "Do you usually eat healthy food?",
+    "answers": [
+      "I try to eat more vegetables and fruits every day.",
+      "Not always, sometimes I eat fast food when I’m busy.",
+      "Yes, I focus on having a balanced diet."
+    ]
+  },
+  {
+    "q": "What food do you dislike?",
+    "answers": [
+      "I don’t really like spicy food because it’s too hot for me.",
+      "I dislike fast food since it’s unhealthy.",
+      "I’m not a fan of seafood because of the smell."
+    ]
+  },
+  {
+    "q": "Do you like fast food?",
+    "answers": [
+      "Yes, it’s tasty but not very healthy.",
+      "Sometimes, but I don’t eat it too often.",
+      "I like fast food when I’m in a hurry."
+    ]
+  },
+  {
+    "q": "Do you enjoy cooking?",
+    "answers": [
+      "Yes, cooking is fun and relaxing for me.",
+      "Sometimes I cook when I have free time.",
+      "I enjoy cooking because I can control what I eat."
+    ]
+  },
+  {
+    "q": "Who usually cooks in your family?",
+    "answers": [
+      "My mother usually cooks for us.",
+      "Sometimes my father cooks when he’s free.",
+      "I also help with cooking when I have time."
+    ]
+  },
+  {
+    "q": "Do you eat breakfast every day?",
+    "answers": [
+      "Yes, breakfast gives me energy for the day.",
+      "Not always, sometimes I skip it when I’m busy.",
+      "I usually eat something light in the morning."
+    ]
+  },
+  {
+    "q": "What do you usually eat for breakfast?",
+    "answers": [
+      "I usually have bread and milk for breakfast.",
+      "Sometimes I eat noodles or rice in the morning.",
+      "I prefer a simple breakfast like fruit or yogurt."
+    ]
+  },
+  {
+    "q": "What is your favorite drink?",
+    "answers": [
+      "I love coffee because it keeps me awake.",
+      "Tea is my favorite since it’s refreshing.",
+      "I like orange juice because it’s healthy and tasty."
+    ]
+  },
+  {
+    "q": "Do you prefer sweet food or salty food?",
+    "answers": [
+      "I prefer sweet food like cakes and ice cream.",
+      "Salty food is better for me because I can eat more.",
+      "I like both, but I try not to eat too much sugar."
+    ]
+  },
+  {
+    "q": "Do you like spicy food?",
+    "answers": [
+      "Yes, spicy food makes dishes more exciting.",
+      "Not really, I can’t handle too much spice.",
+      "Sometimes I eat spicy food when I want something different."
+    ]
+  },
+  {
+    "q": "Do you eat meat?",
+    "answers": [
+      "Yes, I eat meat almost every day.",
+      "I like chicken the most because it’s healthy.",
+      "Sometimes I try to eat less meat for health reasons."
+    ]
+  },
+  {
+    "q": "Do you like seafood?",
+    "answers": [
+      "Yes, I love seafood, especially grilled fish.",
+      "I sometimes eat seafood but not very often.",
+      "No, I don’t really like the smell of seafood."
+    ]
+  },
+  {
+    "q": "Do you usually eat fruit?",
+    "answers": [
+      "Yes, I eat fruit every day because it’s healthy.",
+      "I like tropical fruits like mango and banana.",
+      "I try to eat fruit instead of snacks."
+    ]
+  },
+  {
+    "q": "Do you like desserts?",
+    "answers": [
+      "Yes, I love ice cream and cakes.",
+      "Desserts are my favorite part of a meal.",
+      "I enjoy desserts, but I try not to eat too much."
+    ]
+  },
+  {
+    "q": "What food is popular in your country?",
+    "answers": [
+      "Pho is very popular and well-known around the world.",
+      "Banh mi is popular because it’s cheap and tasty.",
+      "Hotpot is also a favorite for many families."
+    ]
+  },
+  {
+    "q": "Do you prefer rice or bread?",
+    "answers": [
+      "I prefer rice because I grew up eating it.",
+      "Bread is easier to prepare and eat.",
+      "I like both, depending on the meal."
+    ]
+  },
+  {
+    "q": "Do you eat vegetables every day?",
+    "answers": [
+      "Yes, I always include vegetables in my meals.",
+      "I try to eat more vegetables for my health.",
+      "Sometimes I forget, but I know it’s important."
+    ]
+  },
+  {
+    "q": "Do you think food in your country is healthy?",
+    "answers": [
+      "Yes, most Vietnamese food is healthy and balanced.",
+      "Some dishes are healthy, but others are too oily.",
+      "Traditional food is healthier than fast food."
+    ]
+  },
+  {
+    "q": "What food do you usually eat when you are busy?",
+    "answers": [
+      "I usually eat fast food like sandwiches or noodles.",
+      "Sometimes I just grab bread and milk.",
+      "I prefer simple meals like rice and vegetables."
+    ]
+  },
+  {
+    "q": "What is your comfort food?",
+    "answers": [
+      "Noodles are my comfort food because they are easy to cook.",
+      "I love chocolate when I feel stressed.",
+      "Rice with fried egg is my favorite comfort food."
+    ]
+  },
+  {
+    "q": "Do you like traditional food or modern food?",
+    "answers": [
+      "I prefer traditional food because it reminds me of home.",
+      "Modern food is interesting, but I still like traditional dishes more.",
+      "Both are good, but traditional food is healthier."
+    ]
+  },
+  {
+    "q": "What food do you usually eat on special occasions?",
+    "answers": [
+      "On Tet holiday, we usually eat sticky rice cake.",
+      "We eat roasted chicken and spring rolls on special days.",
+      "Hotpot is a common food for family gatherings."
+    ]
+  },
+  {
+    "q": "Do you think young people eat differently from old people?",
+    "answers": [
+      "Yes, young people like fast food while old people prefer traditional dishes.",
+      "Older people usually eat healthier than the young.",
+      "Yes, but sometimes they enjoy the same dishes."
+    ]
+  },
+  {
+    "q": "What food reminds you of your childhood?",
+    "answers": [
+      "Rice with fish reminds me of my childhood meals.",
+      "I always remember the taste of homemade soup.",
+      "Fried rice is something I ate often when I was young."
+    ]
+  },
+  {
+    "q": "Do you think cooking is important?",
+    "answers": [
+      "Yes, cooking is an important life skill.",
+      "Of course, cooking helps us eat healthier.",
+      "Cooking is important because it brings family together."
+    ]
+  },
+  {
+    "q": "Do you prefer eating alone or with others?",
+    "answers": [
+      "I prefer eating with others because it’s more enjoyable.",
+      "Sometimes I like eating alone to save time.",
+      "I enjoy eating with family or friends."
+    ]
+  },
+  {
+    "q": "Do you usually snack between meals?",
+    "answers": [
+      "Yes, I like to eat fruit as a snack.",
+      "Sometimes I eat biscuits or chips between meals.",
+      "Not often, because I don’t want to gain weight."
+    ]
+  },
+  {
+    "q": "What is the most expensive food you have ever eaten?",
+    "answers": [
+      "I once tried lobster, which was very expensive.",
+      "The most expensive food I ate was steak in a restaurant.",
+      "I tried sushi in Japan and it cost a lot."
+    ]
+  },
+  {
+    "q": "Do you think people waste food nowadays?",
+    "answers": [
+      "Yes, many people buy too much food and throw it away.",
+      "Food waste is a big problem in modern society.",
+      "I think people should be more careful not to waste food."
+    ]
+  },
+  {
+    "q": "Do you like eating street food?",
+    "answers": [
+      "Yes, street food is cheap and delicious.",
+      "I often eat street food because it’s convenient.",
+      "I like it, but sometimes I worry about hygiene."
+    ]
+  },
+  {
+    "q": "Do you like international food?",
+    "answers": [
+      "Yes, I enjoy Italian food like pasta and pizza.",
+      "Sometimes I eat Japanese food such as sushi.",
+      "I like trying food from different countries."
+    ]
+  },
+  {
+    "q": "Do you prefer hot food or cold food?",
+    "answers": [
+      "I prefer hot food because it tastes better.",
+      "Cold food like salad is good in summer.",
+      "It depends on the weather and my mood."
+    ]
+  },
+  {
+    "q": "Do you eat three meals a day?",
+    "answers": [
+      "Yes, I usually have breakfast, lunch, and dinner.",
+      "Sometimes I skip breakfast if I wake up late.",
+      "I try to eat three meals a day to stay healthy."
+    ]
+  },
+  {
+    "q": "Do you enjoy eating sweets?",
+    "answers": [
+      "Yes, I love cakes and chocolate.",
+      "Sometimes, but I try not to eat too much sugar.",
+      "I enjoy sweets on special occasions."
+    ]
+  },
+  {
+    "q": "Do you like eating salad?",
+    "answers": [
+      "Yes, salad is fresh and healthy.",
+      "I like salad with chicken or tuna.",
+      "Sometimes I eat salad when I want something light."
+    ]
+  },
+  {
+    "q": "Do you think food is too expensive nowadays?",
+    "answers": [
+      "Yes, food prices are going up quickly.",
+      "Some food is expensive, but basic things are still affordable.",
+      "I think eating out is more expensive than cooking at home."
+    ]
+  },
+  {
+    "q": "Do you like eating noodles?",
+    "answers": [
+      "Yes, noodles are quick and tasty.",
+      "I often eat instant noodles when I’m busy.",
+      "I love traditional noodle soups like pho."
+    ]
+  },
+  {
+    "q": "Do you like eating rice?",
+    "answers": [
+      "Yes, rice is the main food in my country.",
+      "I eat rice almost every day.",
+      "Rice is my favorite because it goes well with everything."
+    ]
+  },
+  {
+    "q": "Do you enjoy eating meat or vegetables more?",
+    "answers": [
+      "I prefer vegetables because they are healthy.",
+      "Meat is more delicious for me, especially chicken.",
+      "I like a balance of both meat and vegetables."
+    ]
+  },
+  {
+    "q": "Do you usually eat snacks at night?",
+    "answers": [
+      "Yes, sometimes I eat chips or biscuits at night.",
+      "I try not to snack at night because it’s unhealthy.",
+      "Occasionally, I eat fruit before sleeping."
+    ]
+  },
+  {
+    "q": "What food do you usually eat at parties?",
+    "answers": [
+      "We usually have fried chicken and spring rolls at parties.",
+      "Pizza and soft drinks are common at parties.",
+      "Hotpot is a popular choice for family parties."
+    ]
+  },
+  {
+    "q": "Do you like drinking milk?",
+    "answers": [
+      "Yes, I drink milk every morning.",
+      "I like milk because it’s healthy and tasty.",
+      "Sometimes I drink milk, but not every day."
+    ]
+  },
+
+
+  {
+    "q": "Do you work or are you a student?",
+    "answers": [
+      "I am currently working in a small company.",
+      "I am a student, but I also do part-time work.",
+      "Right now I’m studying, but I plan to work soon."
+    ]
+  },
+  {
+    "q": "What is your job?",
+    "answers": [
+      "I work as an English teacher in a high school.",
+      "I am an accountant in a private company.",
+      "I work in IT, mainly dealing with software support."
+    ]
+  },
+  {
+    "q": "Why did you choose this job?",
+    "answers": [
+      "I chose it because I’m interested in numbers and finance.",
+      "I enjoy teaching and helping students learn.",
+      "This job gives me opportunities to develop my skills."
+    ]
+  },
+  {
+    "q": "Do you enjoy your work?",
+    "answers": [
+      "Yes, I really enjoy my work because it’s rewarding.",
+      "Most of the time, but sometimes it gets stressful.",
+      "I do, especially when I can learn new things."
+    ]
+  },
+  {
+    "q": "What do you usually do at work?",
+    "answers": [
+      "I usually manage documents and prepare reports.",
+      "I spend most of my time answering emails and calls.",
+      "My main task is to support customers with their problems."
+    ]
+  },
+  {
+    "q": "Do you get along with your colleagues?",
+    "answers": [
+      "Yes, we have a good team spirit at work.",
+      "Most of them are friendly and helpful.",
+      "Sometimes there are disagreements, but we solve them quickly."
+    ]
+  },
+  {
+    "q": "Do you prefer working alone or in a team?",
+    "answers": [
+      "I prefer working in a team because we can support each other.",
+      "Working alone helps me focus better.",
+      "I like both, depending on the type of task."
+    ]
+  },
+  {
+    "q": "Do you think your job is difficult?",
+    "answers": [
+      "Yes, sometimes it’s challenging, but I like challenges.",
+      "It’s not too difficult, but it requires patience.",
+      "Some parts are hard, especially when deadlines are tight."
+    ]
+  },
+  {
+    "q": "What skills are important for your job?",
+    "answers": [
+      "Communication skills are very important in my job.",
+      "I need to have good problem-solving skills.",
+      "Teamwork and time management are essential."
+    ]
+  },
+  {
+    "q": "Do you think your job is interesting?",
+    "answers": [
+      "Yes, it’s interesting because I meet new people every day.",
+      "It’s quite interesting since I can learn something new.",
+      "Sometimes it’s boring, but overall I enjoy it."
+    ]
+  },
+  {
+    "q": "Do you think your job is stressful?",
+    "answers": [
+      "Yes, especially when there are many tasks at the same time.",
+      "Sometimes it’s stressful, but I try to manage it.",
+      "Not too much, because I know how to stay calm."
+    ]
+  },
+  {
+    "q": "Do you usually work overtime?",
+    "answers": [
+      "Yes, sometimes I have to work late to finish tasks.",
+      "Not often, but I do it when necessary.",
+      "I try not to because I want to balance my life."
+    ]
+  },
+  {
+    "q": "Do you think work-life balance is important?",
+    "answers": [
+      "Yes, it’s very important for both health and happiness.",
+      "Without balance, people will get stressed easily.",
+      "I always try to balance work with family time."
+    ]
+  },
+  {
+    "q": "Do you like your working hours?",
+    "answers": [
+      "Yes, I think my working hours are quite reasonable.",
+      "Not really, I wish I could start later in the morning.",
+      "It’s fine, but sometimes I feel tired after long hours."
+    ]
+  },
+  {
+    "q": "Do you work on weekends?",
+    "answers": [
+      "No, weekends are for rest and family.",
+      "Sometimes, but I prefer to have weekends free.",
+      "Only if there is an urgent deadline."
+    ]
+  },
+  {
+    "q": "Do you think your job is well paid?",
+    "answers": [
+      "Not really, I think I deserve a higher salary.",
+      "It’s enough for my basic needs but not much more.",
+      "Yes, I think my salary is fair for the work I do."
+    ]
+  },
+  {
+    "q": "What do you find most difficult about your job?",
+    "answers": [
+      "The hardest part is dealing with difficult clients.",
+      "Working under pressure is the most challenging.",
+      "Sometimes managing time is really difficult."
+    ]
+  },
+  {
+    "q": "Would you like to change your job in the future?",
+    "answers": [
+      "Yes, I would like to try a different field.",
+      "Maybe, if I find a better opportunity.",
+      "No, I think I’m happy with my current job."
+    ]
+  },
+  {
+    "q": "What would be your dream job?",
+    "answers": [
+      "My dream job is to be a travel blogger.",
+      "I would love to become a university lecturer.",
+      "Working as a designer would be my dream job."
+    ]
+  },
+  {
+    "q": "Do you think it is easy to get a good job nowadays?",
+    "answers": [
+      "No, it’s quite competitive to get a good job.",
+      "It depends on your skills and qualifications.",
+      "It’s not easy, but with hard work you can find one."
+    ]
+  },
+  {
+    "q": "Do you prefer a job with high salary or job satisfaction?",
+    "answers": [
+      "I prefer job satisfaction because money is not everything.",
+      "Both are important, but satisfaction is more important.",
+      "A high salary is nice, but I want to enjoy my job too."
+    ]
+  },
+  {
+    "q": "Do you prefer an office job or a field job?",
+    "answers": [
+      "I prefer an office job because it’s more stable.",
+      "A field job is more exciting and dynamic.",
+      "I think both have advantages and disadvantages."
+    ]
+  },
+  {
+    "q": "Do you want to work abroad?",
+    "answers": [
+      "Yes, working abroad would give me new experiences.",
+      "Maybe, but I also want to stay close to my family.",
+      "No, I prefer working in my own country."
+    ]
+  },
+  {
+    "q": "Do you think it’s better to work for a small or big company?",
+    "answers": [
+      "A big company gives more opportunities and benefits.",
+      "Small companies are better because they are more flexible.",
+      "It depends on the career goals of each person."
+    ]
+  },
+  {
+    "q": "Do you like working with people?",
+    "answers": [
+      "Yes, I enjoy teamwork and meeting new people.",
+      "Most of the time, but sometimes I need personal space.",
+      "Yes, because working with people makes the job more fun."
+    ]
+  },
+  {
+    "q": "Do you prefer a permanent job or a flexible job?",
+    "answers": [
+      "I prefer a permanent job because it’s more secure.",
+      "A flexible job gives me more freedom with time.",
+      "Both are good, but security is more important to me."
+    ]
+  },
+  {
+    "q": "Do you think technology has changed the way people work?",
+    "answers": [
+      "Yes, technology makes work faster and easier.",
+      "Of course, many jobs now depend on computers.",
+      "Technology has made communication more efficient at work."
+    ]
+  },
+  {
+    "q": "Do you think teamwork is important at work?",
+    "answers": [
+      "Yes, teamwork helps people solve problems better.",
+      "It’s important because no one can do everything alone.",
+      "Teamwork creates a better working atmosphere."
+    ]
+  },
+  {
+    "q": "Do you like your boss?",
+    "answers": [
+      "Yes, my boss is supportive and fair.",
+      "Sometimes, but he can be very strict.",
+      "Overall yes, but I wish my boss communicated more clearly."
+    ]
+  },
+  {
+    "q": "Do you prefer working in the morning or at night?",
+    "answers": [
+      "I prefer mornings because I feel more active.",
+      "At night, I can concentrate better.",
+      "It depends on the type of task I’m doing."
+    ]
+  },
+  {
+    "q": "What kind of work do you dislike?",
+    "answers": [
+      "I dislike repetitive work because it’s boring.",
+      "I don’t like jobs with too much stress.",
+      "Any job without creativity is not suitable for me."
+    ]
+  },
+  {
+    "q": "Do you like learning new skills at work?",
+    "answers": [
+      "Yes, learning new skills helps me improve.",
+      "I like it because it makes the job more interesting.",
+      "Of course, it’s important for career development."
+    ]
+  },
+  {
+    "q": "Do you think women and men should do the same kind of work?",
+    "answers": [
+      "Yes, both should have equal opportunities.",
+      "It depends on their skills, not their gender.",
+      "Yes, nowadays men and women can do the same jobs."
+    ]
+  },
+  {
+    "q": "Do you think people should retire early?",
+    "answers": [
+      "Yes, retiring early gives people more time to enjoy life.",
+      "Not always, because some people still enjoy working.",
+      "It depends on their health and financial situation."
+    ]
+  },
+  {
+    "q": "Do you think people should work hard or work smart?",
+    "answers": [
+      "I think working smart is more important nowadays.",
+      "Both are necessary, but working smart saves time.",
+      "Work smart, but also be consistent and hardworking."
+    ]
+  },
+  {
+    "q": "Do you think it is important to like your job?",
+    "answers": [
+      "Yes, if you don’t like it, you won’t do well.",
+      "It’s important because work takes a lot of time in life.",
+      "Of course, job satisfaction affects your happiness."
+    ]
+  },
+  {
+    "q": "Do you think people change jobs often nowadays?",
+    "answers": [
+      "Yes, many young people change jobs frequently.",
+      "It’s common because they want better opportunities.",
+      "Yes, but it can be risky if you don’t plan well."
+    ]
+  },
+  {
+    "q": "Do you think money is the most important thing in a job?",
+    "answers": [
+      "No, money is important but not everything.",
+      "Job satisfaction and growth are more important.",
+      "Both salary and satisfaction are important in a job."
+    ]
+  },
+  {
+    "q": "Do you prefer working indoors or outdoors?",
+    "answers": [
+      "I prefer working indoors because it’s more comfortable.",
+      "Outdoors is better because I like fresh air.",
+      "It depends, but indoors is more practical for me."
+    ]
+  },
+  {
+    "q": "Do you prefer working in the city or the countryside?",
+    "answers": [
+      "I prefer the city because there are more opportunities.",
+      "The countryside is more peaceful and less stressful.",
+      "Both are good, but the city fits my lifestyle better."
+    ]
+  },
+  {
+    "q": "Do you like having meetings at work?",
+    "answers": [
+      "Yes, meetings help us understand tasks clearly.",
+      "Sometimes meetings are useful, but too many are boring.",
+      "I don’t mind meetings if they are short and effective."
+    ]
+  },
+  {
+    "q": "Do you think people should dress formally for work?",
+    "answers": [
+      "Yes, formal clothes show respect in the workplace.",
+      "It depends on the type of job and company culture.",
+      "Formal dress is important, but comfort also matters."
+    ]
+  },
+  {
+    "q": "Do you think young people should get work experience?",
+    "answers": [
+      "Yes, experience is very useful for their future career.",
+      "Of course, it helps them understand the real workplace.",
+      "Yes, even part-time jobs can teach valuable skills."
+    ]
+  },
+  {
+    "q": "Do you think technology will replace many jobs?",
+    "answers": [
+      "Yes, some jobs will be replaced by machines.",
+      "It’s true, but new jobs will also appear.",
+      "Technology will change jobs, not completely replace them."
+    ]
+  },
+  {
+    "q": "Do you think it’s better to be self-employed or to work for a company?",
+    "answers": [
+      "Being self-employed gives more freedom but more risk.",
+      "Working for a company is more stable and secure.",
+      "It depends on personality and goals of each person."
+    ]
+  },
+  {
+    "q": "Do you want to keep doing your current job in the future?",
+    "answers": [
+      "Yes, I enjoy it and I want to develop in this field.",
+      "Maybe, but I am open to other opportunities.",
+      "I’m not sure yet, I will see how it goes."
+    ]
+  },
+
+
+  {
+    "q": "Do you like using technology?",
+    "answers": [
+      "Yes, I use technology every day and I find it very useful.",
+      "Of course, it makes my life more convenient.",
+      "I do, especially when it helps me save time."
+    ]
+  },
+  {
+    "q": "What technology do you use most often?",
+    "answers": [
+      "I use my smartphone the most because it has everything I need.",
+      "I often use my laptop for study and work.",
+      "I spend a lot of time on the internet through my phone."
+    ]
+  },
+  {
+    "q": "Do you like using computers?",
+    "answers": [
+      "Yes, I like using computers for studying and entertainment.",
+      "Of course, I use computers almost every day.",
+      "I do, especially for watching movies and browsing the web."
+    ]
+  },
+  {
+    "q": "Do you use social media?",
+    "answers": [
+      "Yes, I use Facebook and Instagram almost every day.",
+      "Of course, social media helps me stay connected with friends.",
+      "I do, but I try not to spend too much time on it."
+    ]
+  },
+  {
+    "q": "What apps do you use the most?",
+    "answers": [
+      "I use messaging apps like Zalo and Messenger the most.",
+      "I spend a lot of time on YouTube for entertainment.",
+      "I usually use Google Maps when I travel."
+    ]
+  },
+  {
+    "q": "Do you use technology for studying?",
+    "answers": [
+      "Yes, I use online resources and learning apps every day.",
+      "Of course, technology makes studying much easier.",
+      "I do, especially when I search for information on the internet."
+    ]
+  },
+  {
+    "q": "Do you think technology makes life easier?",
+    "answers": [
+      "Yes, technology saves time and effort in daily life.",
+      "Of course, it helps people communicate and work faster.",
+      "I think so, because it makes everything more convenient."
+    ]
+  },
+  {
+    "q": "Do you think technology makes people lazy?",
+    "answers": [
+      "Yes, sometimes people depend too much on machines.",
+      "It can, if people don’t use it wisely.",
+      "I think technology has both positive and negative effects."
+    ]
+  },
+  {
+    "q": "Do you prefer using a phone or a computer?",
+    "answers": [
+      "I prefer my phone because it’s more portable.",
+      "I like using my computer for work and study.",
+      "It depends, but usually I use my phone more."
+    ]
+  },
+  {
+    "q": "Do you shop online?",
+    "answers": [
+      "Yes, I often buy clothes and books online.",
+      "Of course, online shopping is very convenient.",
+      "I do, but sometimes I still go to stores."
+    ]
+  },
+  {
+    "q": "Do you think online shopping is safe?",
+    "answers": [
+      "Not always, there are risks of scams online.",
+      "It’s safe if you use trusted websites.",
+      "I think it depends on how careful you are."
+    ]
+  },
+  {
+    "q": "Do you play video games?",
+    "answers": [
+      "Yes, I sometimes play games to relax.",
+      "Of course, I enjoy playing with my friends online.",
+      "I do, but only when I have free time."
+    ]
+  },
+  {
+    "q": "Do you think children should use smartphones?",
+    "answers": [
+      "Yes, but only for learning and limited time.",
+      "They can, but parents should control the usage.",
+      "I think it’s okay if they don’t spend too much time on it."
+    ]
+  },
+  {
+    "q": "Do you think technology helps people communicate?",
+    "answers": [
+      "Yes, people can talk anytime with apps and phones.",
+      "Of course, technology connects people around the world.",
+      "I think communication is much easier now with technology."
+    ]
+  },
+  {
+    "q": "Do you use technology for entertainment?",
+    "answers": [
+      "Yes, I watch movies and listen to music online.",
+      "Of course, I use YouTube and Netflix for fun.",
+      "I do, especially when I want to relax at home."
+    ]
+  },
+  {
+    "q": "Do you think you spend too much time on your phone?",
+    "answers": [
+      "Yes, sometimes I use it for hours without noticing.",
+      "I think so, but I try to control it.",
+      "Not really, I only use it when necessary."
+    ]
+  },
+  {
+    "q": "Do you use technology at work?",
+    "answers": [
+      "Yes, I use computers and the internet every day.",
+      "Of course, my job depends a lot on technology.",
+      "I do, especially for writing emails and reports."
+    ]
+  },
+  {
+    "q": "Do you prefer reading books or reading online?",
+    "answers": [
+      "I prefer reading online because it’s faster and cheaper.",
+      "Books are good, but online reading is more convenient.",
+      "I like both, depending on the situation."
+    ]
+  },
+  {
+    "q": "Do you think technology is changing education?",
+    "answers": [
+      "Yes, many students now study online.",
+      "Of course, technology makes learning more interactive.",
+      "I think it gives people more ways to study."
+    ]
+  },
+  {
+    "q": "Do you think robots will replace human jobs?",
+    "answers": [
+      "Yes, some simple jobs will be replaced by robots.",
+      "Of course, but humans will still be needed for creative work.",
+      "I think technology will change jobs, not completely replace them."
+    ]
+  },
+  {
+    "q": "Do you think technology makes people closer or more distant?",
+    "answers": [
+      "It makes people closer online but distant in real life.",
+      "Both, because it connects people but reduces face-to-face talk.",
+      "I think it depends on how people use it."
+    ]
+  },
+  {
+    "q": "Do you think technology is expensive?",
+    "answers": [
+      "Yes, new devices are usually very expensive.",
+      "Of course, not everyone can afford the latest technology.",
+      "I think prices are high, but technology is still worth it."
+    ]
+  },
+  {
+    "q": "Do you think young people depend too much on technology?",
+    "answers": [
+      "Yes, many young people spend hours on their phones.",
+      "Of course, they use technology for almost everything.",
+      "I think dependence on technology is becoming a problem."
+    ]
+  },
+  {
+    "q": "Do you think technology affects people’s health?",
+    "answers": [
+      "Yes, too much screen time is bad for the eyes.",
+      "Of course, sitting too long with devices is unhealthy.",
+      "I think people should use technology more carefully."
+    ]
+  },
+  {
+    "q": "Do you use technology when you travel?",
+    "answers": [
+      "Yes, I use Google Maps and booking apps.",
+      "Of course, technology makes traveling easier.",
+      "I do, especially for finding restaurants and hotels."
+    ]
+  },
+  {
+    "q": "Do you prefer traditional teaching or online learning?",
+    "answers": [
+      "I prefer traditional teaching because it’s more interactive.",
+      "Online learning is flexible, but face-to-face is better.",
+      "Both are good, but I learn faster in class."
+    ]
+  },
+  {
+    "q": "Do you think technology will change schools in the future?",
+    "answers": [
+      "Yes, students may study more with computers.",
+      "Of course, online classes will be more popular.",
+      "I think schools will use more digital tools."
+    ]
+  },
+  {
+    "q": "Do you think technology is good for the environment?",
+    "answers": [
+      "Yes, green technology can protect the environment.",
+      "Not always, because some technology creates pollution.",
+      "I think it depends on how people use it."
+    ]
+  },
+  {
+    "q": "Do you think technology is important in daily life?",
+    "answers": [
+      "Yes, I can’t imagine life without technology.",
+      "Of course, technology is part of everything we do.",
+      "I think it’s very important for modern life."
+    ]
+  },
+  {
+    "q": "Do you like trying new technology?",
+    "answers": [
+      "Yes, I like testing new apps and devices.",
+      "Of course, I enjoy learning how new things work.",
+      "I do, but sometimes I find it a bit difficult."
+    ]
+  },
+  {
+    "q": "Do you think technology can improve healthcare?",
+    "answers": [
+      "Yes, new machines help doctors treat patients better.",
+      "Of course, technology saves many lives.",
+      "I think medical technology is very important for health."
+    ]
+  },
+  {
+    "q": "Do you think technology makes people happier?",
+    "answers": [
+      "Yes, it brings entertainment and convenience.",
+      "Sometimes, but too much technology can cause stress.",
+      "I think happiness depends on how we use it."
+    ]
+  },
+  {
+    "q": "Do you think older people find technology difficult?",
+    "answers": [
+      "Yes, many older people don’t know how to use it.",
+      "Of course, they need help with modern devices.",
+      "I think some older people can adapt, but not all."
+    ]
+  },
+  {
+    "q": "Do you think schools should teach technology?",
+    "answers": [
+      "Yes, students need technology skills for the future.",
+      "Of course, it’s very important in education now.",
+      "I think schools should use more digital tools in class."
+    ]
+  },
+  {
+    "q": "Do you think technology makes people more creative?",
+    "answers": [
+      "Yes, people can create art and music with apps.",
+      "Of course, technology gives us new ways to be creative.",
+      "I think creativity is easier with digital tools."
+    ]
+  },
+  {
+    "q": "Do you think online banking is safe?",
+    "answers": [
+      "Yes, it’s safe if you use secure websites.",
+      "Of course, but people should be careful with passwords.",
+      "I think online banking is convenient and safe enough."
+    ]
+  },
+  {
+    "q": "Do you think technology makes people smarter?",
+    "answers": [
+      "Yes, we can learn a lot online.",
+      "Of course, information is easy to find now.",
+      "I think technology helps, but people still need to think."
+    ]
+  },
+  {
+    "q": "Do you think children should use the internet?",
+    "answers": [
+      "Yes, but only for education and fun activities.",
+      "Of course, but parents should guide them.",
+      "I think it’s okay if they don’t spend too much time online."
+    ]
+  },
+  {
+    "q": "Do you think technology can solve world problems?",
+    "answers": [
+      "Yes, technology can help fight diseases and climate change.",
+      "Of course, but people must use it wisely.",
+      "I think it helps, but it’s not the only solution."
+    ]
+  },
+  {
+    "q": "Do you prefer texting or calling?",
+    "answers": [
+      "I prefer texting because it’s quick and easy.",
+      "Calling is better for important conversations.",
+      "I use both, but texting is more convenient."
+    ]
+  },
+  {
+    "q": "Do you think technology is addictive?",
+    "answers": [
+      "Yes, many people can’t live without their phones.",
+      "Of course, social media is very addictive.",
+      "I think people should control their use of technology."
+    ]
+  },
+  {
+    "q": "Do you think technology makes people less social?",
+    "answers": [
+      "Yes, some people only talk online, not in real life.",
+      "Of course, it reduces face-to-face interaction.",
+      "I think it depends on how people use technology."
+    ]
+  },
+  {
+    "q": "Do you think online classes are effective?",
+    "answers": [
+      "Yes, online classes are flexible and convenient.",
+      "Of course, but traditional classes are still better.",
+      "I think both online and offline classes are useful."
+    ]
+  },
+  {
+    "q": "Do you think technology will change our future?",
+    "answers": [
+      "Yes, it will make life more advanced.",
+      "Of course, technology is shaping the future.",
+      "I think the future will depend a lot on technology."
+    ]
+  },
+  {
+    "q": "Do you think artificial intelligence is useful?",
+    "answers": [
+      "Yes, AI can help with many difficult tasks.",
+      "Of course, AI makes life easier and faster.",
+      "I think AI will be very important in the future."
+    ]
+  },
+  {
+    "q": "Do you think technology is always positive?",
+    "answers": [
+      "No, it has both good and bad sides.",
+      "Of course not, sometimes technology causes problems.",
+      "I think it depends on how people use it."
+    ]
+  },
+  {
+    "q": "Do you think technology makes studying more interesting?",
+    "answers": [
+      "Yes, students can learn with videos and apps.",
+      "Of course, learning is more fun with technology.",
+      "I think it makes studying easier and more exciting."
+    ]
+  },
+  {
+    "q": "Do you think people can live without technology?",
+    "answers": [
+      "No, it’s very hard to imagine life without it.",
+      "Of course not, technology is everywhere now.",
+      "I think life would be boring and difficult without it."
+    ]
+  },
+  {
+    "q": "Do you think technology has changed family life?",
+    "answers": [
+      "Yes, families can stay connected even when far away.",
+      "Of course, but sometimes technology reduces face-to-face talk.",
+      "I think it has both positive and negative effects."
+    ]
+  },
+  {
+    "q": "Do you think young people are better at using technology?",
+    "answers": [
+      "Yes, they grow up with technology, so it’s easy for them.",
+      "Of course, young people adapt faster to new devices.",
+      "I think older people can learn, but young people learn faster."
+    ]
+  },
+
+
+  {
+    "q": "Do you like traveling?",
+    "answers": [
+      "Yes, I enjoy traveling because it helps me relax and explore new things.",
+      "Of course, I love visiting new places and meeting people.",
+      "I do, especially when I can travel with my family or friends."
+    ]
+  },
+  {
+    "q": "How often do you travel?",
+    "answers": [
+      "I usually travel once or twice a year, during holidays.",
+      "Not very often, maybe once every few years.",
+      "I try to travel whenever I have enough time and money."
+    ]
+  },
+  {
+    "q": "Do you prefer traveling alone or with others?",
+    "answers": [
+      "I prefer traveling with friends because it’s more fun.",
+      "I like traveling alone sometimes to enjoy freedom.",
+      "Both are nice, but I usually go with family."
+    ]
+  },
+  {
+    "q": "Do you like traveling by plane?",
+    "answers": [
+      "Yes, it’s the fastest and most convenient way.",
+      "I do, but sometimes it’s expensive.",
+      "I don’t mind, but I prefer short flights."
+    ]
+  },
+  {
+    "q": "What is your favorite way to travel?",
+    "answers": [
+      "I like traveling by motorbike because it feels adventurous.",
+      "I prefer going by car since it’s comfortable.",
+      "I enjoy flying because it saves time."
+    ]
+  },
+  {
+    "q": "Do you prefer traveling to cities or the countryside?",
+    "answers": [
+      "I prefer cities because there are more things to do.",
+      "I like the countryside for its peaceful atmosphere.",
+      "Both are interesting, depending on my mood."
+    ]
+  },
+  {
+    "q": "Do you like traveling to foreign countries?",
+    "answers": [
+      "Yes, I love experiencing new cultures and food.",
+      "Of course, traveling abroad is very exciting.",
+      "I do, but it’s expensive so I can’t do it often."
+    ]
+  },
+  {
+    "q": "Do you need a lot of money to travel?",
+    "answers": [
+      "Yes, usually traveling costs quite a lot.",
+      "Not always, budget traveling is also possible.",
+      "I think money is important, but planning well helps save costs."
+    ]
+  },
+  {
+    "q": "Do you prefer package tours or traveling independently?",
+    "answers": [
+      "I prefer independent travel because I like freedom.",
+      "Package tours are easier since everything is prepared.",
+      "Both are good, but I usually choose independent trips."
+    ]
+  },
+  {
+    "q": "Do you take photos when you travel?",
+    "answers": [
+      "Yes, I always take photos to keep memories.",
+      "Of course, I like sharing them on social media.",
+      "I do, especially of beautiful landscapes and food."
+    ]
+  },
+  {
+    "q": "Do you buy souvenirs when you travel?",
+    "answers": [
+      "Yes, I often buy small gifts for my family.",
+      "Of course, I like to collect souvenirs from different places.",
+      "I do, but not every time, only when I see something special."
+    ]
+  },
+  {
+    "q": "Do you prefer traveling in summer or winter?",
+    "answers": [
+      "I prefer summer because the weather is good for beaches.",
+      "I like winter because it feels less crowded.",
+      "Both are fine, but summer trips are more common for me."
+    ]
+  },
+  {
+    "q": "Do you think traveling is important?",
+    "answers": [
+      "Yes, it helps people learn and relax.",
+      "Of course, traveling broadens the mind.",
+      "I think it is important for both education and fun."
+    ]
+  },
+  {
+    "q": "Do you like traveling to the beach?",
+    "answers": [
+      "Yes, I love swimming and walking on the sand.",
+      "Of course, the sea always makes me feel relaxed.",
+      "I do, especially when I travel with friends."
+    ]
+  },
+  {
+    "q": "Do you prefer traveling by train or by bus?",
+    "answers": [
+      "I prefer trains because they are more comfortable.",
+      "Buses are cheaper, so I take them often.",
+      "Both are okay, but I like trains for long trips."
+    ]
+  },
+  {
+    "q": "Do you usually plan your trips?",
+    "answers": [
+      "Yes, I like making plans before traveling.",
+      "Of course, planning helps save time and money.",
+      "Sometimes, but I also enjoy spontaneous trips."
+    ]
+  },
+  {
+    "q": "Do you think young people like traveling more than old people?",
+    "answers": [
+      "Yes, young people have more energy and curiosity.",
+      "Of course, old people prefer staying at home.",
+      "I think it depends on each person’s interests."
+    ]
+  },
+  {
+    "q": "Do you think traveling is good for learning languages?",
+    "answers": [
+      "Yes, it helps me practice speaking with locals.",
+      "Of course, traveling gives real-life language experience.",
+      "I think it’s the best way to improve quickly."
+    ]
+  },
+  {
+    "q": "Do you think traveling is good for children?",
+    "answers": [
+      "Yes, children can learn a lot from new places.",
+      "Of course, it helps them understand the world better.",
+      "I think traveling makes children more open-minded."
+    ]
+  },
+  {
+    "q": "Do you like short trips or long trips?",
+    "answers": [
+      "I prefer short trips because they are less tiring.",
+      "I like long trips if I have enough time.",
+      "Both are nice, but short trips are more convenient."
+    ]
+  },
+  {
+    "q": "Do you like business trips?",
+    "answers": [
+      "Not really, because they are stressful.",
+      "Sometimes, if I can also do some sightseeing.",
+      "I prefer personal trips for fun."
+    ]
+  },
+  {
+    "q": "Do you prefer traveling with family or friends?",
+    "answers": [
+      "I like traveling with my family because it feels warm.",
+      "I prefer going with friends for more fun.",
+      "Both are good, but family trips are more meaningful."
+    ]
+  },
+  {
+    "q": "Do you think traveling is tiring?",
+    "answers": [
+      "Yes, sometimes long trips are very tiring.",
+      "Of course, but it’s worth it for the experience.",
+      "I think traveling is tiring but exciting."
+    ]
+  },
+  {
+    "q": "Do you like trying new food when traveling?",
+    "answers": [
+      "Yes, I love tasting local dishes.",
+      "Of course, food is an important part of travel.",
+      "I do, especially street food from new places."
+    ]
+  },
+  {
+    "q": "Do you think traveling is expensive?",
+    "answers": [
+      "Yes, it usually costs a lot of money.",
+      "Not always, it depends on the place and plan.",
+      "I think it can be cheap if you travel smart."
+    ]
+  },
+  {
+    "q": "Do you like visiting famous places?",
+    "answers": [
+      "Yes, I enjoy seeing famous landmarks.",
+      "Of course, it feels exciting to be there.",
+      "I do, but I also like hidden spots."
+    ]
+  },
+  {
+    "q": "Do you think traveling is safe?",
+    "answers": [
+      "Yes, if you are careful and plan well.",
+      "Of course, but accidents can still happen.",
+      "I think safety depends on the place."
+    ]
+  },
+  {
+    "q": "Do you think traveling makes people happier?",
+    "answers": [
+      "Yes, it gives people new experiences and memories.",
+      "Of course, traveling reduces stress and boredom.",
+      "I think traveling always brings happiness."
+    ]
+  },
+  {
+    "q": "Do you think traveling helps people make friends?",
+    "answers": [
+      "Yes, I often meet new people when traveling.",
+      "Of course, travel connects people easily.",
+      "I think making friends is one of the best parts of traveling."
+    ]
+  },
+  {
+    "q": "Do you like visiting historical places?",
+    "answers": [
+      "Yes, I find history very interesting.",
+      "Of course, old buildings are full of stories.",
+      "I do, especially ancient temples and castles."
+    ]
+  },
+  {
+    "q": "Do you prefer traveling by yourself or with a tour guide?",
+    "answers": [
+      "I prefer traveling alone because I enjoy freedom.",
+      "Guided tours are better for learning details.",
+      "Both are useful depending on the trip."
+    ]
+  },
+  {
+    "q": "Do you prefer traveling for relaxation or adventure?",
+    "answers": [
+      "I prefer relaxation, like going to the beach.",
+      "Adventure trips are exciting and memorable.",
+      "Both are good, but I usually relax more."
+    ]
+  },
+  {
+    "q": "Do you like staying in hotels when traveling?",
+    "answers": [
+      "Yes, hotels are comfortable and convenient.",
+      "Of course, I enjoy good service in hotels.",
+      "I do, but sometimes I stay in homestays."
+    ]
+  },
+  {
+    "q": "Do you think traveling is popular in your country?",
+    "answers": [
+      "Yes, many people in my country love traveling.",
+      "Of course, local tourism is growing fast.",
+      "I think traveling is very common now."
+    ]
+  },
+  {
+    "q": "Do you like traveling for festivals?",
+    "answers": [
+      "Yes, I enjoy experiencing local festivals.",
+      "Of course, festivals are colorful and fun.",
+      "I do, especially traditional cultural events."
+    ]
+  },
+  {
+    "q": "Do you like traveling for shopping?",
+    "answers": [
+      "Yes, I often shop for clothes when I travel.",
+      "Of course, local markets are very interesting.",
+      "I do, especially when I visit big cities."
+    ]
+  },
+  {
+    "q": "Do you think traveling is good for health?",
+    "answers": [
+      "Yes, it reduces stress and makes people happier.",
+      "Of course, walking and exploring is good exercise.",
+      "I think traveling improves both body and mind."
+    ]
+  },
+  {
+    "q": "Do you think traveling is becoming easier nowadays?",
+    "answers": [
+      "Yes, technology makes traveling much easier.",
+      "Of course, booking tickets online is very simple now.",
+      "I think traveling is more convenient than before."
+    ]
+  },
+  {
+    "q": "Do you like traveling for nature?",
+    "answers": [
+      "Yes, I love seeing mountains and forests.",
+      "Of course, nature trips are very relaxing.",
+      "I do, especially when I go hiking."
+    ]
+  },
+  {
+    "q": "Do you like visiting new countries?",
+    "answers": [
+      "Yes, I enjoy learning about different cultures.",
+      "Of course, visiting other countries is exciting.",
+      "I do, but it’s expensive so I can’t do it often."
+    ]
+  },
+  {
+    "q": "Do you prefer traveling by car or by bike?",
+    "answers": [
+      "I prefer cars because they are more comfortable.",
+      "I like bikes for short trips and adventure.",
+      "Both are good, but cars are safer."
+    ]
+  },
+  {
+    "q": "Do you think traveling can be stressful?",
+    "answers": [
+      "Yes, sometimes planning a trip is stressful.",
+      "Of course, delays and traffic can make it hard.",
+      "I think traveling has both stress and fun."
+    ]
+  },
+  {
+    "q": "Do you like traveling at night?",
+    "answers": [
+      "Not really, I prefer daytime travel.",
+      "Sometimes, night buses or trains are convenient.",
+      "I do, but only for short distances."
+    ]
+  },
+  {
+    "q": "Do you prefer traveling to famous cities or hidden places?",
+    "answers": [
+      "I prefer famous cities because they have more attractions.",
+      "Hidden places are interesting and less crowded.",
+      "Both are good, but I usually visit famous cities first."
+    ]
+  },
+  {
+    "q": "Do you think traveling can change people?",
+    "answers": [
+      "Yes, traveling makes people more open-minded.",
+      "Of course, it gives new experiences and ideas.",
+      "I think travel changes people in many positive ways."
+    ]
+  },
+  {
+    "q": "Do you think traveling will be different in the future?",
+    "answers": [
+      "Yes, technology will make traveling faster and easier.",
+      "Of course, future travel will be more advanced.",
+      "I think traveling will become more popular and cheaper."
+    ]
+  }
+]
+
